@@ -1,9 +1,9 @@
 id: io.github.savantsavior.t-story
 runtime: org.freedesktop.Platform
-runtime-version: '25.08'
+runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 base: org.godotengine.godot.BaseApp
-base-version: '4.5'
+base-version: '4.7'
 command: godot-runner
 
 finish-args:
@@ -19,27 +19,27 @@ modules:
 
     sources:
       - type: file
-        url: https://raw.githubusercontent.com/savantsavior/t-story/1a996ad434900a34734c69fd20bdb25ef8a89a19/io.github.savantsavior.t-story.desktop
+        url: https://raw.githubusercontent.com/savantsavior/t-story/5a71faa42963dca7d076d2611c0bfb55b910b6e6/io.github.savantsavior.t-story.desktop
         sha256: 6863cfadbc5c1e97520b968b5120278c2c7b0b99c2729acfe743e7e80645e98c
 
       - type: file
-        url: https://raw.githubusercontent.com/savantsavior/t-story/1a996ad434900a34734c69fd20bdb25ef8a89a19/io.github.savantsavior.t-story.metainfo.xml
-        sha256: 276a44baa150f4b2eacae9ce4fdedf78abda9beab4107de4481d06023e82f5d3
+        url: https://raw.githubusercontent.com/savantsavior/t-story/5a71faa42963dca7d076d2611c0bfb55b910b6e6/io.github.savantsavior.t-story.metainfo.xml
+        sha256: d7367eece757065c33f01eb1b1a52a1e15c33bc73c7321c584ee864f55a9ff09
 
       - type: file
-        url: https://raw.githubusercontent.com/savantsavior/t-story/1a996ad434900a34734c69fd20bdb25ef8a89a19/io.github.savantsavior.t-story.png
+        url: https://raw.githubusercontent.com/savantsavior/t-story/5a71faa42963dca7d076d2611c0bfb55b910b6e6/io.github.savantsavior.t-story.png
         sha256: f30f0fe26859ebf5f8e8cde60522fce25fac1856db05b0b48ca76fab7e76728f
 
       - type: file
-        url: https://github.com/savantsavior/t-story/releases/download/v4.0.0/T-Story_RC3F.pck
-        sha256: 5d274f3ea8d9cfd3c8101aedc27f9bf1c649d6070d9e3a57a43a0eb47f12a743
+        url: https://github.com/savantsavior/t-story/releases/download/v5.0.0/T-Story_v5.0.0.pck
+        sha256: 79c1514cf23c4cd71521c77d0da0cda618d328a0a9a95866963e5970f6882ada
 
       - type: file
-        url: https://raw.githubusercontent.com/savantsavior/t-story/1a996ad434900a34734c69fd20bdb25ef8a89a19/LICENSE
+        url: https://raw.githubusercontent.com/savantsavior/t-story/5a71faa42963dca7d076d2611c0bfb55b910b6e6/LICENSE
         sha256: a9a83ec7c3487058eb281620bdaf81bf9f4b5b7bd1169816ff30ae94732f92b0
 
     build-commands:
-      - install -Dm644 T-Story_RC3F.pck ${FLATPAK_DEST}/bin/godot-runner.pck
+      - install -Dm644 T-Story_v5.0.0.pck ${FLATPAK_DEST}/bin/godot-runner.pck
 
       - install -Dm644 ${FLATPAK_ID}.desktop ${FLATPAK_DEST}/share/applications/${FLATPAK_ID}.desktop
 
